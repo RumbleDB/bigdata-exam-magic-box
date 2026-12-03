@@ -13,7 +13,7 @@ services:
     # Checks for a newer version at most once a day; force it with `docker compose pull`.
     # For an exam, replace `latest` with a version tag like 2026.11.03-a1b2c3d.
     image: ghcr.io/rumbledb/bigdata-exam-magic-box:latest
-    pull_policy: daily
+    pull_policy: always
     volumes:
       - ./notebooks/:/home
     ports:
